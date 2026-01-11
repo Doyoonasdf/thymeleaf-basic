@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <h1>LocalDateTime</h1>
+
+    <ul>
+        <li>default = <span th:text="${localDateTime1}"></span></li>
+        <li>yyyy-MM-dd HH:mm:ss = <span th:text="${#temporals.format(localDateTime1, 'yyyy-MM-dd HH:mm:ss')}"></span></li>
+    </ul>
+
+    <h1>LocalDateTime - Utils</h1>
+    <ul>
+        <li>${#temporals.day(localDateTime1)} = <span th:text="${#temporals.day(localDateTime1)}"></span></li>
+        <li>${#temporals.month(localDateTime1)} = <span th:text="${#temporals.month(localDateTime1)}"> </span></li>
+        <li>${#temporals.monthName(localDateTime1)} = <span th:text="${#temporals.monthName(localDateTime1)}"></span></li>
+        <li>${#temporals.monthNameShort(localDateTime1)} = <span th:text="${#temporals.monthNameShort(localDateTime1)}"></span></li>
+        <li>${#temporals.year(localDateTime1)} = <span th:text="${#temporals.year(localDateTime1)}"></span></li>
+        <li>${#temporals.dayOfWeek(localDateTime1)} = <span th:text="${#temporals.dayOfWeek(localDateTime1)}"></span></li>
+        <li>${#temporals.dayOfWeekName(localDateTime1)} = <span th:text="${#temporals.dayOfWeekName(localDateTime1)}"></span></li>
+        <li>${#temporals.dayOfWeekNameShort(localDateTime1)} = <span th:text="${#temporals.dayOfWeekNameShort(localDateTime1)}"></span></li>
+        <li>${#temporals.hour(localDateTime1)} = <span th:text="${#temporals.hour(localDateTime1)}"></span></li>
+        <li>${#temporals.minute(localDateTime1)} = <span th:text="${#temporals.minute(localDateTime1)}"></span></li>
+        <li>${#temporals.second(localDateTime1)} = <span th:text="${#temporals.second(localDateTime1)}"></span></li>
+        <li>${#temporals.nanosecond(localDateTime1)} = <span th:text="${#temporals.nanosecond(localDateTime1)}"></span></li>
+    </ul>
+</body>
+</html>
